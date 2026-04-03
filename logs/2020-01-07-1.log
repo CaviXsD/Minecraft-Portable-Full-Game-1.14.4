@@ -1,0 +1,664 @@
+[11:25:13] [main/INFO]: Loading tweak class name optifine.OptiFineTweaker
+[11:25:13] [main/INFO]: Using primary tweak class name optifine.OptiFineTweaker
+[11:25:13] [main/INFO]: Calling tweak class optifine.OptiFineTweaker
+[11:25:13] [main/INFO]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[11:25:14] [main/INFO]: [OptiFine] *** Reflector Forge ***
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.model.Attributes
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: mods.betterfoliage.client.BetterFoliageClient
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.BrandingControl
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.capabilities.ICapabilityProvider
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.capabilities.CapabilityProvider
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.client.ClientModLoader
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.event.world.ChunkEvent$Load
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.client.ClientHooks
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.CrashReportExtender
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.GuiScreenEvent$DrawScreenEvent$Pre
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.GuiScreenEvent$DrawScreenEvent$Post
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.EntityViewRenderEvent$FogColors
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.EntityViewRenderEvent$RenderFogEvent
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.event.entity.EntityJoinWorldEvent
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.eventbus.api.Event
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.eventbus.api.IEventBus
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.eventbus.api.Event$Result
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeBlock
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.model.pipeline.ForgeBlockModelRenderer
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: dnv.getTexture
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: dpt.getModelData
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.addDestroyEffects
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.addHitEffects
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.canRenderInLayer
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.getLightValue
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.getStateAtViewpoint
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.hasTileEntity
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: net.minecraftforge.common.extensions.IForgeBlockState.isAir
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeFluidState
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeEntity
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: ais.getTags
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Field not present: aix.NAMETAG_DISTANCE
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.event.ForgeEventFactory
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: clj.getTags
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.ForgeHooksClient
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.ForgeConfig
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.ForgeConfig$Client
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.ForgeConfigSpec$ConfigValue
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeItem
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeItemStack
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.ForgeI18n
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.model.IModel
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: cxz.setKeyConflictContext
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: cxz.setKeyModifierAndCode
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: cxz.getKeyModifier
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.ForgeMod
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: dof.fromJson
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeEffect
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeEffectInstance
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.registries.ForgeRegistryEntry
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeTileEntity
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: cvd$b.preDraw
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Method not present: cvd$b.postDraw
+[11:25:14] [main/WARN]: [OptiFine] Field not found: tileEntitiesToBeRemoved
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.extensions.IForgeDimension
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.client.gui.GuiModList
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.IRenderHandler
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.ItemModelMesherForge
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.settings.KeyConflictContext
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.settings.KeyModifier
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.model.pipeline.LightUtil
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.common.Loader
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.MinecraftForge
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.MinecraftForgeClient
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.gui.NotificationModUpdateScreen
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.event.entity.PlaySoundAtEntityEvent
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderBlockOverlayEvent$OverlayType
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.client.registry.RenderingRegistry
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderItemInFrameEvent
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderLivingEvent$Pre
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderLivingEvent$Post
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderLivingEvent$Specials$Pre
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.RenderLivingEvent$Specials$Post
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.event.ScreenshotEvent
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.server.ServerLifecycleHooks
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.fml.client.SplashProgress
+[11:25:14] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.event.world.WorldEvent$Load
+[11:25:14] [main/INFO]: [OptiFine] *** Reflector Vanilla ***
+[11:25:14] [main/INFO]: Setting user: unnamed
+[11:25:17] [main/INFO]: LWJGL Version: 3.2.2 build 10
+[11:25:19] [main/INFO]: [OptiFine] 
+[11:25:19] [main/INFO]: [OptiFine] OptiFine_1.14.4_HD_U_F2
+[11:25:19] [main/INFO]: [OptiFine] Build: 20190725-110651
+[11:25:19] [main/INFO]: [OptiFine] OS: Windows 8.1 (amd64) version 6.3
+[11:25:19] [main/INFO]: [OptiFine] Java: 1.8.0_51, Oracle Corporation
+[11:25:19] [main/INFO]: [OptiFine] VM: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+[11:25:19] [main/INFO]: [OptiFine] LWJGL: 3.3.0 Win32 WGL EGL OSMesa VisualC DLL
+[11:25:19] [main/INFO]: [OptiFine] OpenGL: GeForce GTX 1050 Ti/PCIe/SSE2, version 4.6.0 NVIDIA 388.13, NVIDIA Corporation
+[11:25:19] [main/INFO]: [OptiFine] OpenGL Version: 4.6.0
+[11:25:19] [main/INFO]: [OptiFine] Maximum texture size: 32768x32768
+[11:25:19] [VersionCheck/INFO]: [OptiFine] Checking for new version
+[11:25:19] [main/INFO]: [Shaders] OpenGL Version: 4.6.0 NVIDIA 388.13
+[11:25:19] [main/INFO]: [Shaders] Vendor:  NVIDIA Corporation
+[11:25:19] [main/INFO]: [Shaders] Renderer: GeForce GTX 1050 Ti/PCIe/SSE2
+[11:25:19] [main/INFO]: [Shaders] Capabilities:  2.0  2.1  3.0  3.2  4.0 
+[11:25:19] [main/INFO]: [Shaders] GL_MAX_DRAW_BUFFERS: 8
+[11:25:19] [main/INFO]: [Shaders] GL_MAX_COLOR_ATTACHMENTS_EXT: 8
+[11:25:19] [main/INFO]: [Shaders] GL_MAX_TEXTURE_IMAGE_UNITS: 32
+[11:25:19] [main/INFO]: [Shaders] Load shaders configuration.
+[11:25:19] [main/INFO]: [Shaders] Save shaders configuration.
+[11:25:19] [main/INFO]: [Shaders] No shaderpack loaded.
+[11:25:19] [main/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.client.model.ModelLoader
+[11:25:19] [main/INFO]: Narrator library for x64 successfully loaded
+[11:25:20] [main/INFO]: [OptiFine] *** Reloading textures ***
+[11:25:20] [main/INFO]: [OptiFine] Resource packs: Default
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] Multitexture: false
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_pane_white.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_white.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_orange.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_pane_orange.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_magenta.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_pane_magenta.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_light_blue.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_pane_light_blue.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_pane_yellow.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_yellow.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_lime.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_pane_lime.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pane_pink.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pink.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_gray.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_pane_gray.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_light_gray.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_pane_light_gray.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_cyan.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_pane_cyan.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_pane_purple.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_purple.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_blue.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_pane_blue.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_brown.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_pane_brown.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_green.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_pane_green.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_pane_red.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_red.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_black.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_pane_black.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass_pane.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/30_bookshelf/bookshelf.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/40_sandstone/sandstone.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/41_red_sandstone/red_sandstone.properties
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] Multipass connected textures: false
+[11:25:22] [Server-Worker-2/INFO]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[11:25:24] [Server-Worker-2/INFO]: [OptiFine] Mipmap levels: 4
+[11:25:24] [main/INFO]: OpenAL initialized.
+[11:25:24] [main/INFO]: Sound engine started
+[11:25:24] [main/INFO]: Created: 1024x512 textures-atlas
+[11:25:24] [main/INFO]: [OptiFine] Animated sprites: 33
+[11:25:25] [main/INFO]: Created: 256x256 textures/particle-atlas
+[11:25:25] [main/INFO]: Created: 256x256 textures/painting-atlas
+[11:25:25] [main/INFO]: Created: 128x128 textures/mob_effect-atlas
+[11:25:25] [main/INFO]: [OptiFine] *** Reloading custom textures ***
+[11:28:22] [main/INFO]: [Shaders] Loaded shaderpack: (internal)
+[11:28:22] [main/INFO]: [OptiFine] Using legacy block aliases: flattening_ids.txt
+[11:28:22] [main/INFO]: [OptiFine] Legacy block aliases: 2751
+[11:28:22] [main/INFO]: Reloading ResourceManager: Default
+[11:28:22] [main/INFO]: [OptiFine] *** Reloading textures ***
+[11:28:22] [main/INFO]: [OptiFine] Resource packs: Default
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] Multitexture: false
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_pane_white.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_white.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_orange.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_pane_orange.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_magenta.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_pane_magenta.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_light_blue.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_pane_light_blue.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_pane_yellow.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_yellow.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_lime.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_pane_lime.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pane_pink.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pink.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_gray.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_pane_gray.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_light_gray.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_pane_light_gray.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_cyan.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_pane_cyan.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_pane_purple.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_purple.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_blue.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_pane_blue.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_brown.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_pane_brown.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_green.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_pane_green.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_pane_red.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_red.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_black.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_pane_black.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass_pane.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/30_bookshelf/bookshelf.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/40_sandstone/sandstone.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/41_red_sandstone/red_sandstone.properties
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] Multipass connected textures: false
+[11:28:23] [Server-Worker-12/INFO]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[11:28:24] [Server-Worker-12/INFO]: [OptiFine] Mipmap levels: 4
+[11:28:24] [main/INFO]: OpenAL initialized.
+[11:28:24] [main/INFO]: Sound engine started
+[11:28:24] [main/INFO]: Created: 1024x512 textures-atlas
+[11:28:24] [main/INFO]: [Shaders] Allocate texture map normal: 1024x512, mipmaps: 4
+[11:28:24] [main/INFO]: [Shaders] Allocate texture map specular: 1024x512, mipmaps: 4
+[11:28:24] [main/INFO]: [OptiFine] Animated sprites: 33
+[11:28:24] [main/INFO]: Created: 256x256 textures/particle-atlas
+[11:28:24] [main/INFO]: Created: 256x256 textures/painting-atlas
+[11:28:24] [main/INFO]: Created: 128x128 textures/mob_effect-atlas
+[11:28:24] [main/INFO]: [OptiFine] *** Reloading custom textures ***
+[11:28:28] [main/INFO]: [Shaders] Loaded shaderpack: Sildurs Vibrant Shaders v1.262 Extreme-VL.zip
+[11:28:28] [main/INFO]: [OptiFine] [Shaders] Worlds: -1, 1
+[11:28:28] [main/INFO]: [OptiFine] [Shaders] Parsing block mappings: /shaders/block.properties
+[11:28:28] [main/INFO]: [OptiFine] [Shaders] Parsing entity mappings: /shaders/entity.properties
+[11:28:28] [main/INFO]: [Shaders] Custom uniform: inSwamp
+[11:28:28] [main/INFO]: [Shaders] Custom uniform: BiomeTemp
+[11:28:28] [main/INFO]: [Shaders] Custom uniform: framemod8
+[11:28:28] [main/INFO]: Reloading ResourceManager: Default
+[11:28:28] [main/INFO]: [OptiFine] *** Reloading textures ***
+[11:28:28] [main/INFO]: [OptiFine] Resource packs: Default
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] Multitexture: false
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_pane_white.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/00_glass_white/glass_white.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_orange.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/01_glass_orange/glass_pane_orange.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_magenta.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/02_glass_magenta/glass_pane_magenta.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_light_blue.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/03_glass_light_blue/glass_pane_light_blue.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_pane_yellow.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/04_glass_yellow/glass_yellow.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_lime.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/05_glass_lime/glass_pane_lime.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pane_pink.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/06_glass_pink/glass_pink.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_gray.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/07_glass_gray/glass_pane_gray.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_light_gray.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/08_glass_light_gray/glass_pane_light_gray.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_cyan.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/09_glass_cyan/glass_pane_cyan.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_pane_purple.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/10_glass_purple/glass_purple.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_blue.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/11_glass_blue/glass_pane_blue.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_brown.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/12_glass_brown/glass_pane_brown.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_green.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/13_glass_green/glass_pane_green.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_pane_red.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/14_glass_red/glass_red.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_black.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/15_glass_black/glass_pane_black.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/20_glass/glass_pane.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/30_bookshelf/bookshelf.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/40_sandstone/sandstone.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] ConnectedTextures: optifine/ctm/default/41_red_sandstone/red_sandstone.properties
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] Multipass connected textures: false
+[11:28:29] [Server-Worker-11/INFO]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[11:28:30] [Server-Worker-11/INFO]: [OptiFine] Mipmap levels: 4
+[11:28:30] [main/INFO]: OpenAL initialized.
+[11:28:30] [main/INFO]: Sound engine started
+[11:28:30] [main/INFO]: Created: 1024x512 textures-atlas
+[11:28:30] [main/INFO]: [Shaders] Allocate texture map normal: 1024x512, mipmaps: 4
+[11:28:30] [main/INFO]: [Shaders] Allocate texture map specular: 1024x512, mipmaps: 4
+[11:28:30] [main/INFO]: [OptiFine] Animated sprites: 33
+[11:28:30] [main/INFO]: Created: 256x256 textures/particle-atlas
+[11:28:30] [main/INFO]: Created: 256x256 textures/painting-atlas
+[11:28:30] [main/INFO]: Created: 128x128 textures/mob_effect-atlas
+[11:28:30] [main/INFO]: [OptiFine] *** Reloading custom textures ***
+[11:28:34] [main/INFO]: [Shaders] Save shaders configuration.
+[11:31:54] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:31:54] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:31:54] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:31:54] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:31:54] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:31:54] [Server thread/INFO]: Starting integrated minecraft server version 1.14.4
+[11:31:54] [Server thread/INFO]: Generating keypair
+[11:31:54] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
+[11:31:54] [Server thread/INFO]: Reloading ResourceManager: Default
+[11:31:55] [Server thread/INFO]: Loaded 6 recipes
+[11:31:55] [Server thread/INFO]: Loaded 811 advancements
+[11:31:57] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:31:57] [main/INFO]: Preparing spawn area: 0%
+[11:31:58] [main/INFO]: Preparing spawn area: 0%
+[11:31:58] [main/INFO]: Preparing spawn area: 0%
+[11:31:59] [main/INFO]: Preparing spawn area: 3%
+[11:31:59] [main/INFO]: Preparing spawn area: 7%
+[11:32:00] [main/INFO]: Preparing spawn area: 10%
+[11:32:00] [main/INFO]: Preparing spawn area: 18%
+[11:32:01] [main/INFO]: Preparing spawn area: 23%
+[11:32:01] [main/INFO]: Preparing spawn area: 26%
+[11:32:02] [main/INFO]: Preparing spawn area: 31%
+[11:32:02] [main/INFO]: Preparing spawn area: 35%
+[11:32:03] [main/INFO]: Preparing spawn area: 41%
+[11:32:03] [main/INFO]: Preparing spawn area: 46%
+[11:32:04] [main/INFO]: Preparing spawn area: 52%
+[11:32:04] [main/INFO]: Preparing spawn area: 58%
+[11:32:05] [main/INFO]: Preparing spawn area: 65%
+[11:32:05] [main/INFO]: Preparing spawn area: 71%
+[11:32:06] [main/INFO]: Preparing spawn area: 77%
+[11:32:06] [main/INFO]: Preparing spawn area: 83%
+[11:32:07] [main/INFO]: Preparing spawn area: 91%
+[11:32:07] [main/INFO]: Time elapsed: 9949 ms
+[11:32:07] [Server thread/INFO]: Changing view distance to 6, from 10
+[11:32:08] [Server thread/INFO]: unnamed[local:E:c3f983be] logged in with entity id 376 at (-18.5, 64.0, -220.5)
+[11:32:08] [Server thread/INFO]: unnamed joined the game
+[11:32:08] [Server thread/INFO]: Saving and pausing game...
+[11:32:08] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:32:08] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:32:08] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:32:08] [Texture Downloader #1/ERROR]: Couldn't download http texture: java.io.IOException: Only protocol http is supported: https://localhost:6543/block_screen.html/?id=3d3af8ef-24b7-4ba0-a870-415b2566385a
+[11:32:08] [main/INFO]: Loaded 0 advancements
+[11:32:08] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:08] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:08] [main/INFO]: [Shaders] Program loaded: shadow
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_basic
+[11:32:09] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:09] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_textured
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_skybasic
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_skytextured
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_clouds
+[11:32:09] [main/INFO]: [Shaders] gcolor format: RGBA8
+[11:32:09] [main/INFO]: [Shaders] gdepth format: RGBA16
+[11:32:09] [main/INFO]: [Shaders] gnormal format: RGB10_A2
+[11:32:09] [main/INFO]: [Shaders] composite format: R11F_G11F_B10F
+[11:32:09] [main/INFO]: [Shaders] gaux1 format: RGBA16
+[11:32:09] [main/INFO]: [Shaders] gaux2 format: R11F_G11F_B10F
+[11:32:09] [main/INFO]: [Shaders] gaux3 format: R11F_G11F_B10F
+[11:32:09] [main/INFO]: [Shaders] gaux4 format: R11F_G11F_B10F
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_terrain
+[11:32:09] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:09] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_block
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_armor_glint
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_weather
+[11:32:09] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:09] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:09] [main/INFO]: [Shaders] Program loaded: gbuffers_water
+[11:32:09] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:09] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:09] [main/INFO]: [Shaders] shadowHardwareFiltering0
+[11:32:09] [main/INFO]: [Shaders] shadowHardwareFiltering1
+[11:32:09] [main/INFO]: [Shaders] Sun path rotation: -40.0
+[11:32:09] [main/INFO]: [Shaders] Program loaded: composite
+[11:32:09] [main/INFO]: [Shaders] gaux1 mipmap enabled
+[11:32:09] [main/INFO]: [Shaders] Noise texture enabled
+[11:32:09] [main/INFO]: [Shaders] Noise texture resolution: 128
+[11:32:09] [main/INFO]: [Shaders] Wetness halflife: 200.0
+[11:32:09] [main/INFO]: [Shaders] Dryness halflife: 75.0
+[11:32:09] [main/INFO]: [Shaders] Program loaded: composite1
+[11:32:09] [main/INFO]: [Shaders] gaux4 clear disabled
+[11:32:09] [main/INFO]: [Shaders] Program loaded: composite2
+[11:32:09] [main/INFO]: [Shaders] colortex7 mipmap enabled
+[11:32:09] [main/INFO]: [Shaders] Program loaded: composite3
+[11:32:09] [main/INFO]: [Shaders] Program loaded: composite4
+[11:32:09] [main/INFO]: [Shaders] Program loaded: final
+[11:32:09] [main/INFO]: [Shaders] usedColorBuffers: 8
+[11:32:09] [main/INFO]: [Shaders] usedDepthBuffers: 3
+[11:32:09] [main/INFO]: [Shaders] usedShadowColorBuffers: 1
+[11:32:09] [main/INFO]: [Shaders] usedShadowDepthBuffers: 2
+[11:32:09] [main/INFO]: [Shaders] usedColorAttachs: 8
+[11:32:09] [main/INFO]: [Shaders] usedDrawBuffers: 6
+[11:32:09] [main/INFO]: [Shaders] Framebuffer created.
+[11:32:09] [main/INFO]: [Shaders] Shadow framebuffer created.
+[11:32:09] [main/INFO]: [Shaders] Reset model renderers
+[11:32:09] [main/INFO]: [Shaders] Reset world renderers
+[11:32:10] [pool-3-thread-1/WARN]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@1f62f4ad[id=9caf827d-757f-0d77-e7d8-203185369941,name=unnamed,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:85) ~[YggdrasilAuthenticationService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:180) [YggdrasilMinecraftSessionService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:60) [YggdrasilMinecraftSessionService$1.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:57) [YggdrasilMinecraftSessionService$1.class:?]
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3716) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2424) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2298) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2211) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache.get(LocalCache.java:4154) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4158) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:5147) [guava-21.0.jar:?]
+	at com.google.common.cache.LocalCache$LocalLoadingCache.getUnchecked(LocalCache.java:5153) [guava-21.0.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:170) [YggdrasilMinecraftSessionService.class:?]
+	at cyc.D(SourceFile:2054) [cyc.class:?]
+	at dxt.a(SourceFile:111) [dxt.class:?]
+	at dxt$$Lambda$2989/1948561870.run(Unknown Source) [dxt.class:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) [?:1.8.0_51]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) [?:1.8.0_51]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1142) [?:1.8.0_51]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:617) [?:1.8.0_51]
+	at java.lang.Thread.run(Thread.java:745) [?:1.8.0_51]
+Caused by: javax.net.ssl.SSLHandshakeException: Remote host closed connection during handshake
+	at sun.security.ssl.SSLSocketImpl.readRecord(SSLSocketImpl.java:992) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.performInitialHandshake(SSLSocketImpl.java:1375) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:1403) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:1387) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:563) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:185) ~[?:1.8.0_51]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1512) ~[?:1.8.0_51]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1440) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254) ~[?:1.8.0_51]
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:130) ~[HttpAuthenticationService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:66) ~[YggdrasilAuthenticationService.class:?]
+	... 20 more
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at sun.security.ssl.InputRecord.read(InputRecord.java:505) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.readRecord(SSLSocketImpl.java:973) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.performInitialHandshake(SSLSocketImpl.java:1375) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:1403) ~[?:1.8.0_51]
+	at sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:1387) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:563) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:185) ~[?:1.8.0_51]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1512) ~[?:1.8.0_51]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1440) ~[?:1.8.0_51]
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254) ~[?:1.8.0_51]
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:130) ~[HttpAuthenticationService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:66) ~[YggdrasilAuthenticationService.class:?]
+	... 20 more
+[11:32:17] [Server thread/INFO]: Saving and pausing game...
+[11:32:17] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:32:17] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:32:17] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:32:35] [Server thread/INFO]: Saving and pausing game...
+[11:32:35] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:32:35] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:32:35] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:32:39] [main/INFO]: [Shaders] Loaded shaderpack: Sildurs Vibrant Shaders v1.262 Extreme.zip
+[11:32:39] [main/INFO]: [OptiFine] [Shaders] Worlds: -1, 1
+[11:32:39] [main/INFO]: [OptiFine] [Shaders] Parsing block mappings: /shaders/block.properties
+[11:32:39] [main/INFO]: [OptiFine] [Shaders] Parsing entity mappings: /shaders/entity.properties
+[11:32:39] [main/INFO]: [Shaders] Custom uniform: inSwamp
+[11:32:39] [main/INFO]: [Shaders] Custom uniform: BiomeTemp
+[11:32:39] [main/INFO]: [Shaders] Custom uniform: framemod8
+[11:32:39] [main/INFO]: [Shaders] Uninit
+[11:32:39] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:39] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:39] [main/INFO]: [Shaders] Program loaded: shadow
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_basic
+[11:32:39] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:39] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_textured
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_skybasic
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_skytextured
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_clouds
+[11:32:39] [main/INFO]: [Shaders] gcolor format: RGBA8
+[11:32:39] [main/INFO]: [Shaders] gdepth format: RGBA16
+[11:32:39] [main/INFO]: [Shaders] gnormal format: RGB10_A2
+[11:32:39] [main/INFO]: [Shaders] composite format: R11F_G11F_B10F
+[11:32:39] [main/INFO]: [Shaders] gaux1 format: RGBA16
+[11:32:39] [main/INFO]: [Shaders] gaux2 format: R11F_G11F_B10F
+[11:32:39] [main/INFO]: [Shaders] gaux3 format: R11F_G11F_B10F
+[11:32:39] [main/INFO]: [Shaders] gaux4 format: R11F_G11F_B10F
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_terrain
+[11:32:39] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:39] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_block
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_armor_glint
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_weather
+[11:32:39] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:39] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:39] [main/INFO]: [Shaders] Program loaded: gbuffers_water
+[11:32:39] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:39] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:39] [main/INFO]: [Shaders] shadowHardwareFiltering0
+[11:32:39] [main/INFO]: [Shaders] shadowHardwareFiltering1
+[11:32:39] [main/INFO]: [Shaders] Sun path rotation: -40.0
+[11:32:39] [main/INFO]: [Shaders] Program loaded: composite
+[11:32:39] [main/INFO]: [Shaders] gaux1 mipmap enabled
+[11:32:39] [main/INFO]: [Shaders] Noise texture enabled
+[11:32:39] [main/INFO]: [Shaders] Noise texture resolution: 128
+[11:32:39] [main/INFO]: [Shaders] Wetness halflife: 200.0
+[11:32:39] [main/INFO]: [Shaders] Dryness halflife: 75.0
+[11:32:40] [main/INFO]: [Shaders] Program loaded: composite1
+[11:32:40] [main/INFO]: [Shaders] gaux4 clear disabled
+[11:32:40] [main/INFO]: [Shaders] Program loaded: composite2
+[11:32:40] [main/INFO]: [Shaders] colortex7 mipmap enabled
+[11:32:40] [main/INFO]: [Shaders] Program loaded: composite3
+[11:32:40] [main/INFO]: [Shaders] Program loaded: composite4
+[11:32:40] [main/INFO]: [Shaders] Program loaded: final
+[11:32:40] [main/INFO]: [Shaders] usedColorBuffers: 8
+[11:32:40] [main/INFO]: [Shaders] usedDepthBuffers: 3
+[11:32:40] [main/INFO]: [Shaders] usedShadowColorBuffers: 1
+[11:32:40] [main/INFO]: [Shaders] usedShadowDepthBuffers: 2
+[11:32:40] [main/INFO]: [Shaders] usedColorAttachs: 8
+[11:32:40] [main/INFO]: [Shaders] usedDrawBuffers: 6
+[11:32:40] [main/INFO]: [Shaders] Framebuffer created.
+[11:32:40] [main/INFO]: [Shaders] Shadow framebuffer created.
+[11:32:40] [main/INFO]: [Shaders] Reset model renderers
+[11:32:40] [main/INFO]: [Shaders] Reset world renderers
+[11:32:41] [main/INFO]: [Shaders] Save shaders configuration.
+[11:32:42] [Server thread/INFO]: Saving and pausing game...
+[11:32:42] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:32:42] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:32:42] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:32:46] [main/INFO]: [Shaders] Loaded shaderpack: Sildurs Vibrant Shaders v1.262 Extreme-VL.zip
+[11:32:46] [main/INFO]: [OptiFine] [Shaders] Worlds: -1, 1
+[11:32:46] [main/INFO]: [OptiFine] [Shaders] Parsing block mappings: /shaders/block.properties
+[11:32:46] [main/INFO]: [OptiFine] [Shaders] Parsing entity mappings: /shaders/entity.properties
+[11:32:46] [main/INFO]: [Shaders] Custom uniform: inSwamp
+[11:32:46] [main/INFO]: [Shaders] Custom uniform: BiomeTemp
+[11:32:46] [main/INFO]: [Shaders] Custom uniform: framemod8
+[11:32:46] [main/INFO]: [Shaders] Uninit
+[11:32:46] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:46] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:46] [main/INFO]: [Shaders] Program loaded: shadow
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_basic
+[11:32:46] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:46] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_textured
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_skybasic
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_skytextured
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_clouds
+[11:32:46] [main/INFO]: [Shaders] gcolor format: RGBA8
+[11:32:46] [main/INFO]: [Shaders] gdepth format: RGBA16
+[11:32:46] [main/INFO]: [Shaders] gnormal format: RGB10_A2
+[11:32:46] [main/INFO]: [Shaders] composite format: R11F_G11F_B10F
+[11:32:46] [main/INFO]: [Shaders] gaux1 format: RGBA16
+[11:32:46] [main/INFO]: [Shaders] gaux2 format: R11F_G11F_B10F
+[11:32:46] [main/INFO]: [Shaders] gaux3 format: R11F_G11F_B10F
+[11:32:46] [main/INFO]: [Shaders] gaux4 format: R11F_G11F_B10F
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_terrain
+[11:32:46] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:46] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_block
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_armor_glint
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_weather
+[11:32:46] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:46] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:46] [main/INFO]: [Shaders] Program loaded: gbuffers_water
+[11:32:46] [main/INFO]: [Shaders] Shadow map distance: 110.0
+[11:32:46] [main/INFO]: [Shaders] Shadow map resolution: 3072
+[11:32:46] [main/INFO]: [Shaders] shadowHardwareFiltering0
+[11:32:46] [main/INFO]: [Shaders] shadowHardwareFiltering1
+[11:32:46] [main/INFO]: [Shaders] Sun path rotation: -40.0
+[11:32:46] [main/INFO]: [Shaders] Program loaded: composite
+[11:32:46] [main/INFO]: [Shaders] gaux1 mipmap enabled
+[11:32:46] [main/INFO]: [Shaders] Noise texture enabled
+[11:32:46] [main/INFO]: [Shaders] Noise texture resolution: 128
+[11:32:46] [main/INFO]: [Shaders] Wetness halflife: 200.0
+[11:32:46] [main/INFO]: [Shaders] Dryness halflife: 75.0
+[11:32:46] [main/INFO]: [Shaders] Program loaded: composite1
+[11:32:46] [main/INFO]: [Shaders] gaux4 clear disabled
+[11:32:46] [main/INFO]: [Shaders] Program loaded: composite2
+[11:32:46] [main/INFO]: [Shaders] colortex7 mipmap enabled
+[11:32:46] [main/INFO]: [Shaders] Program loaded: composite3
+[11:32:46] [main/INFO]: [Shaders] Program loaded: composite4
+[11:32:46] [main/INFO]: [Shaders] Program loaded: final
+[11:32:46] [main/INFO]: [Shaders] usedColorBuffers: 8
+[11:32:46] [main/INFO]: [Shaders] usedDepthBuffers: 3
+[11:32:46] [main/INFO]: [Shaders] usedShadowColorBuffers: 1
+[11:32:46] [main/INFO]: [Shaders] usedShadowDepthBuffers: 2
+[11:32:46] [main/INFO]: [Shaders] usedColorAttachs: 8
+[11:32:46] [main/INFO]: [Shaders] usedDrawBuffers: 6
+[11:32:46] [main/INFO]: [Shaders] Framebuffer created.
+[11:32:46] [main/INFO]: [Shaders] Shadow framebuffer created.
+[11:32:46] [main/INFO]: [Shaders] Reset model renderers
+[11:32:46] [main/INFO]: [Shaders] Reset world renderers
+[11:32:46] [main/INFO]: [Shaders] Save shaders configuration.
+[11:32:49] [main/INFO]: Loaded 9 advancements
+[11:32:53] [main/INFO]: Loaded 12 advancements
+[11:33:21] [main/INFO]: Loaded 24 advancements
+[11:33:40] [main/INFO]: Loaded 30 advancements
+[11:33:49] [Server thread/INFO]: [OptiFine] (Reflector) Class not present: net.minecraftforge.common.ForgeHooks
+[11:34:09] [main/INFO]: Loaded 35 advancements
+[11:34:18] [Server thread/INFO]: Saving and pausing game...
+[11:34:18] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:34:18] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:34:18] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:34:24] [main/INFO]: Reloading ResourceManager: Default, Programmer Art
+[11:34:24] [main/INFO]: [OptiFine] *** Reloading textures ***
+[11:34:24] [main/INFO]: [OptiFine] Resource packs: Programmer Art
+[11:34:24] [Server-Worker-27/INFO]: [OptiFine] Multitexture: false
+[11:34:24] [Server-Worker-27/INFO]: [OptiFine] Multipass connected textures: false
+[11:34:24] [Server-Worker-27/INFO]: [OptiFine] Multipass connected textures: false
+[11:34:24] [Server-Worker-27/INFO]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[11:34:25] [Server-Worker-27/INFO]: [OptiFine] Mipmap levels: 4
+[11:34:25] [main/INFO]: OpenAL initialized.
+[11:34:25] [main/INFO]: Sound engine started
+[11:34:25] [main/INFO]: Created: 512x512 textures-atlas
+[11:34:25] [main/INFO]: [Shaders] Allocate texture map normal: 512x512, mipmaps: 4
+[11:34:25] [main/INFO]: [Shaders] Allocate texture map specular: 512x512, mipmaps: 4
+[11:34:25] [main/INFO]: [OptiFine] Animated sprites: 33
+[11:34:25] [main/INFO]: Created: 256x256 textures/particle-atlas
+[11:34:25] [main/INFO]: Created: 256x256 textures/painting-atlas
+[11:34:25] [main/INFO]: Created: 128x128 textures/mob_effect-atlas
+[11:34:25] [main/INFO]: [OptiFine] *** Reloading custom textures ***
+[11:34:55] [Server thread/INFO]: Saving and pausing game...
+[11:34:55] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:34:55] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:34:55] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:35:23] [Server thread/INFO]: Saving and pausing game...
+[11:35:23] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:35:23] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:35:23] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:35:24] [Server thread/INFO]: unnamed lost connection: Disconnected
+[11:35:24] [Server thread/INFO]: unnamed left the game
+[11:35:24] [Server thread/INFO]: Stopping singleplayer server as player logged out
+[11:35:24] [Server thread/INFO]: Stopping server
+[11:35:24] [Server thread/INFO]: Saving players
+[11:35:24] [Server thread/INFO]: Saving worlds
+[11:35:24] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_nether
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:35:24] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:the_end
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:35:24] [Server thread/INFO]: Saving chunks for level 'bruh county'/minecraft:overworld
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (bruh county): All chunks are saved
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:35:24] [Server thread/INFO]: ThreadedAnvilChunkStorage (bruh county): All chunks are saved
+[11:35:34] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:35:34] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:35:34] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:35:34] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[11:35:34] [main/WARN]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[11:35:34] [Server thread/INFO]: Starting integrated minecraft server version 1.14.4
+[11:35:34] [Server thread/INFO]: Generating keypair
+[11:35:34] [Server thread/INFO]: Found new data pack vanilla, loading it automatically
+[11:35:34] [Server thread/INFO]: Reloading ResourceManager: Default
+[11:35:35] [Server thread/INFO]: Loaded 6 recipes
+[11:35:35] [Server thread/INFO]: Loaded 811 advancements
+[11:35:37] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:35:37] [main/INFO]: Preparing spawn area: 0%
+[11:35:37] [main/INFO]: Preparing spawn area: 1%
+[11:35:38] [main/INFO]: Preparing spawn area: 4%
+[11:35:38] [main/INFO]: Preparing spawn area: 9%
+[11:35:39] [main/INFO]: Preparing spawn area: 13%
+[11:35:39] [main/INFO]: Preparing spawn area: 18%
+[11:35:40] [main/INFO]: Preparing spawn area: 18%
+[11:35:40] [main/INFO]: Preparing spawn area: 26%
+[11:35:41] [main/INFO]: Preparing spawn area: 34%
+[11:35:41] [main/INFO]: Preparing spawn area: 41%
+[11:35:42] [main/INFO]: Preparing spawn area: 44%
+[11:35:42] [main/INFO]: Preparing spawn area: 47%
+[11:35:43] [main/INFO]: Preparing spawn area: 56%
+[11:35:43] [main/INFO]: Preparing spawn area: 63%
+[11:35:44] [main/INFO]: Preparing spawn area: 68%
+[11:35:44] [main/INFO]: Preparing spawn area: 75%
+[11:35:45] [main/INFO]: Preparing spawn area: 81%
+[11:35:45] [main/INFO]: Preparing spawn area: 86%
+[11:35:46] [main/INFO]: Preparing spawn area: 92%
+[11:35:46] [main/INFO]: Preparing spawn area: 97%
+[11:35:47] [main/INFO]: Time elapsed: 9692 ms
+[11:35:47] [Server thread/INFO]: Changing view distance to 6, from 10
+[11:35:47] [Server thread/INFO]: unnamed[local:E:e6a1408a] logged in with entity id 1324 at (-128.5, 68.0, -216.5)
+[11:35:47] [Server thread/INFO]: unnamed joined the game
+[11:35:47] [Server thread/INFO]: Saving and pausing game...
+[11:35:47] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:the_nether
+[11:35:47] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:the_end
+[11:35:47] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:overworld
+[11:35:47] [main/INFO]: Loaded 0 advancements
+[11:35:47] [Texture Downloader #2/ERROR]: Couldn't download http texture: java.io.IOException: Only protocol http is supported: https://localhost:6543/block_screen.html/?id=07e82d78-d1c7-45db-a274-75d429963c4c
+[11:35:55] [Server thread/INFO]: [unnamed: Set the time to 13000]
+[11:35:55] [main/INFO]: [CHAT] Set the time to 13000
+[11:35:57] [Server thread/INFO]: Saving and pausing game...
+[11:35:57] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:the_nether
+[11:35:57] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:the_end
+[11:35:57] [Server thread/INFO]: Saving chunks for level 'b'/minecraft:overworld

@@ -1,0 +1,11 @@
+[12:19:07] [Client thread/WARN]: Skipping bad option: lastServer:
+[12:19:07] [Client thread/INFO]: LWJGL Version: 3.2.2 build 10
+[12:19:10] [Client thread/INFO]: Narrator library for x64 successfully loaded
+[12:19:13] [Client thread/INFO]: OpenAL initialized.
+[12:19:13] [Client thread/INFO]: Sound engine started
+[12:19:13] [Client thread/INFO]: Created: 1024x512 textures-atlas
+[12:19:14] [Client thread/INFO]: Created: 256x256 textures/particle-atlas
+[12:19:14] [Client thread/INFO]: Created: 256x256 textures/painting-atlas
+[12:19:14] [Client thread/INFO]: Created: 256x128 textures/mob_effect-atlas
+[12:19:25] [Client thread/INFO]: Connecting to 10.130.8.177, 50965
+[12:19:26] [Downloader 0/WARN]: Failed to log in: The authentication servers are currently down for maintenance.
